@@ -16,6 +16,10 @@ Ollin Studio es el IDE del ecosistema: la aplicación con la que el usuario prog
 | [0003 ABI](https://github.com/alexrdrzn/ollin/blob/main/docs/specs/0003-runtime-abi.md) | El compilador **genera** módulos WASM según esta ABI |
 | [0004 ollin-link](https://github.com/alexrdrzn/ollin-link/blob/main/docs/specs/0004-ollin-link.md) | Cliente |
 
+## Nombres de paquetes (D26)
+
+Los paquetes JavaScript que salgan de este repositorio (componentes de HMI, SDK…) se publican bajo el scope **`@ollinjs`** en npm (`@ollin` no está disponible). Los crates de Rust usan el prefijo `ollin-`.
+
 ## Depende de
 
 `ollin-runtime` (simulador) y `ollin-link` (cliente), como dependencias de Rust por git con etiqueta fija.
